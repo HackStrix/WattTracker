@@ -1,0 +1,36 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.aapt
+*.app
+*.iPA
+*.ipa
+*.idx
+
+# Log Files
+*.log
+
+# Gradle files
+.gradle/
+build/
+*/build/
+gradlew.bat
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Mac OS X files
+.DS_Store
+
+# IntelliJ IDEA / Android Studio files
+.idea/
+*.iml
+*.iws
+
+# Gemini IDE
+.gemini/
+
+# Keystore files
+*.jks
+*.keystore
